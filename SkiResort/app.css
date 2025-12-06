@@ -1,0 +1,36 @@
+body {
+    background-color: #463d36;
+}
+.container {
+    background-color: white;
+    color: #463d36;
+    font-family: sans-serif;
+    width: 600px;
+    margin: 100px auto;
+    padding: 40px;
+    border-radius: 20px;
+}
+.container p {
+    font-size: 28px;
+}
+.container button {
+    background-color: #463d36;
+    color: white;
+    padding: 30px 40px;
+    font-size: 24px;
+    font-weight: bolder;
+    text-transform: uppercase;
+}
+.container h1 {
+    margin-top: 0;
+    font-size: 40px;
+    text-transform: uppercase;
+    font-weight: lighter;
+}
+.container h2 {
+    font-size: 28px;
+    margin-bottom: 0;
+    color: #a6192e;
+    font-weight: bolder;
+    text-transform: uppercase;
+}
