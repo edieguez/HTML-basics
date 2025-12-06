@@ -1,5 +1,5 @@
 * {
-    /*border: 1px solid rebeccapurple;*/
+    /* border: 1px solid rebeccapurple; */
 }
 body {
     font-family: Cormorant, serif;
@@ -48,4 +48,29 @@ header > h1 {
     width: 100%;
     height: 500px;
     object-fit: cover;
+}
+footer {
+    width: 40%;
+    min-width: 600px;
+    margin: 100px 0 100px 200px;
+}
+footer h3 {
+    font-size: 40px;
+    font-weight: 300;
+}
+.footer__phrase {
+    display: inline-block;
+    border-bottom: 1px solid black;
+    padding-bottom: 8px;
+}
+.contact {
+    margin-top: 100px;
+}
+.contact p {
+    margin: 0px;
+    font-size: 20px;
+}
+.card__container:hover {
+    transform: scale(1.03);
+    transition: transform 0.2s ease;
 }
